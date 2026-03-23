@@ -1,0 +1,12 @@
+emp_id,emp_name,dept_no,email,salary,join_date
+101,John Doe,10,john.doe@example.com,50000,15-01-2022
+102,Jane Smith,20,jane.smith@example.com,60000,01-12-2021
+103,Ravi Kumar,30,ravi.kumar@example.com,55000,10-03-2023
+104,Anita Sharma,20,anita.sharma@example.com,62000,22-07-2022
+105,Sunil Gupta,10,sunil.gupta@example.com,58000,30-09-2021
+106,Meena Reddy,30,jane.smith@example.com,57000,18-05-2023
+107,,40,meena.reddy@example.com,59000,11-11-2022
+108,Kiran Rao,,kiran.rao@example.com,61000,05-06-2022
+109,Arjun Das,50,,63000,20-01-2023
+110,Pooja Singh,60,pooja.singh@example.com,,14-02-2023
+111,Deepak Verma,70,deepak.verma@example.com,54000,

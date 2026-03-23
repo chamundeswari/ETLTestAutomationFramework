@@ -1,0 +1,4 @@
+customer_id,full_name,birth_date,location,active_flag
+101,JOHN DOE,15-06-1985,New York,TRUE
+102,ALICE SMITH,23-11-1990,Los Angeles,FALSE
+103,BOB BROWN,10-03-1978,Delhi,TRUE

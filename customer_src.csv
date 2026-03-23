@@ -1,0 +1,4 @@
+cust_id,cust_name,dob,city,is_active
+101,john doe,1985-06-15,new york,Y
+102,alice smith,1990-11-23,los angeles,N
+103,BOB BROWN,1978-03-10,chicago,Y
